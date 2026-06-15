@@ -1,0 +1,22 @@
+# Ignore Docker context files
+.dockerignore
+Dockerfile
+Jenkinsfile
+README.md
+.git
+.gitignore
+
+# Ignore Python cache
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Ignore virtual environment
+venv/
+env/
+.env
+
+# Ignore IDE files
+.idea/
+.vscode/
